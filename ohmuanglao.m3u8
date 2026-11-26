@@ -1,4 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:6
 #EXT-X-STREAM-INF:BANDWIDTH=2501641,RESOLUTION=854x480,CODECS="avc1.640028,mp4a.40.2",FRAME-RATE=25.000
-https://bx-tv.com/proxy.php?url=https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
+https://www.ultimatemultimediaconsult.com/wp-admin/admin-ajax.php?action=ucs_proxy_m3u8&url=https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
+#https://bx-tv.com/proxy.php?url=https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
